@@ -20,7 +20,7 @@
 - 現代瀏覽器：執行 DOM、Fetch 與圖片處理範例。
 - Fetch 真實請求需網路連線；HEIC 轉換建議透過本地 HTTP server 開啟，避免瀏覽器限制 `file://` 下的 Web Worker。
 
-執行學習範例不需安裝 npm 套件；根目錄的 `package.json` 只提供 Playwright 1.63.0
+執行學習範例不需安裝 npm 套件；根目錄的 `package.json` 只提供 Playwright 1.64.1
 瀏覽器驗收，不參與頁面載入，也沒有 build 或 lint script。
 
 ## 執行方式
