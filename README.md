@@ -16,11 +16,11 @@
 
 ## 環境需求
 
-- Node.js：執行 `async-js/` 與 `es6-features/`；倉庫未鎖定版本，建議使用目前受支援的 LTS 版本。
+- Node.js：執行 `async-js/` 與 `es6-features/`；建議使用 Node.js `26` LTS（`nvm use`）。
 - 現代瀏覽器：執行 DOM、Fetch 與圖片處理範例。
 - Fetch 真實請求需網路連線；HEIC 轉換建議透過本地 HTTP server 開啟，避免瀏覽器限制 `file://` 下的 Web Worker。
 
-執行學習範例不需安裝 npm 套件；根目錄的 `package.json` 只提供 Playwright 1.64.1
+執行學習範例不需安裝 npm 套件；根目錄的 `package.json` 只提供 Playwright 1.66.0
 瀏覽器驗收，不參與頁面載入，也沒有 build 或 lint script。
 
 ## 執行方式
